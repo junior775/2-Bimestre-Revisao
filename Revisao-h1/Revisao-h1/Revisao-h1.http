@@ -1,0 +1,6 @@
+@Revisao_h1_HostAddress = http://localhost:5097
+
+GET {{Revisao_h1_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
